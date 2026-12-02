@@ -7,7 +7,7 @@ mim install mmengine\
 mim install "mmcv>=2.0.0"\
 pip install -U openmim && mim install "mmpretrain>=1.0.0rc6"\
 mim install mmdet\
-pip install "mmrazor>=1.0.0"\
+pip install "mmrazor>=1.0.0"
 
 Run the command\
 1：Supernet pre-training\
@@ -17,4 +17,4 @@ Run the command\
 3: Subnet retraining \
 ./tools/dist_train.sh pest-rcnas/pest_shufflenet_subnet_8xb128_in1k.py\
 4: Detection training\
-./tools/dist_train.sh pest-rcnas/ld_pest-gflv1-r50_fpn_1x_coco.py\
+./tools/dist_train.sh pest-rcnas/ld_pest-gflv1-r50_fpn_1x_coco.py
